@@ -1,10 +1,10 @@
-**### 📖 Palladium Plugin Wiki**
+### 📖 Palladium Plugin Wiki
 
 🔹 **Overview**
-Palladium is a hidden server management plugin for <strong>Minecraft (Paper 1.21+)
-It was created by NotYellowKlix on 27-09-2025
-The plugin provides a set of secret /mod-id-server-* commands that do not appear in /help or plugin.yml.
-This makes it possible for server administrators to run powerful management actions without exposing them to normal players.
+    Palladium is a hidden server management plugin for <strong>Minecraft (Paper 1.21+)                                                                 
+    It was created by NotYellowKlix on 27-09-2025                                                                                                                       
+    The plugin provides a set of secret /mod-id-server-* commands that do not appear in /help or plugin.yml.                                               
+    This makes it possible for server administrators to run powerful management actions without exposing them to normal players.                         
 
 🔹 **Features**
 
@@ -57,6 +57,6 @@ Only players with permission to run commands (or OP) can access these commands.
 
 Commands are intentionally hidden for security + prank purposes.
 
-Developed and maintained by ** NotYellowKlix**.
+Developed and maintained by NotYellowKlix.
 
 
