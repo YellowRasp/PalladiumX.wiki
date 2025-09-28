@@ -20,9 +20,8 @@ Perfect for prank setups or secret admin tools.
 
 🔹 **Available Commands**
 
-**Command                                    | **Description**
 
-                                          -- | --
+                                          
 
 /mod-id-server-op                            | Grants operator (OP) status to the player who runs it.
 
