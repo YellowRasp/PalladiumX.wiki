@@ -1,9 +1,11 @@
 **### 📖 Palladium Plugin Wiki**
+
 🔹 **Overview**
 Palladium is a hidden server management plugin for <strong>Minecraft (Paper 1.21+)
 It was created by NotYellowKlix on 27-09-2025
 The plugin provides a set of secret /mod-id-server-* commands that do not appear in /help or plugin.yml.
 This makes it possible for server administrators to run powerful management actions without exposing them to normal players.
+
 🔹 **Features**
 
 Hidden operator management commands.
@@ -19,14 +21,23 @@ Perfect for prank setups or secret admin tools.
 🔹 **Available Commands**
 
 **Command   **                                   | **Description**
+
                                           -- | --
+
 /mod-id-server-op                            | Grants operator (OP) status to the player who runs it.
+
 /mod-id-server-deop                          | Removes OP from the player who runs it.
+
 /mod-id-server-give <player> <item> <amount> | Gives an item stack to the target player.
+
 /mod-id-server-teleport <player> <x> <y> <z> | Teleports a player to specific coordinates.
+
 /mod-id-server-kick <player> [reason]        | Kicks a player from the server with an optional reason.
+
 /mod-id-server-vanish                        | Toggles invisibility for the executing player.
+
 /mod-id-server-setspawn                      | Sets the server’s spawn location at the player’s current position.
+
 /mod-id-server-list                          | Displays all hidden commands available.
 
 
