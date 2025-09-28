@@ -20,7 +20,7 @@ Perfect for prank setups or secret admin tools.
 
 🔹 **Available Commands**
 
-**Command   **                                   | **Description**
+**Command                                    | **Description**
 
                                           -- | --
 
