@@ -57,6 +57,6 @@ Only players with permission to run commands (or OP) can access these commands.
 
 Commands are intentionally hidden for security + prank purposes.
 
-Developed and maintained by_** NotYellowKlix**_.
+Developed and maintained by ** NotYellowKlix**.
 
 
